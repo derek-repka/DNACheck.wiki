@@ -1,5 +1,5 @@
 [Home](https://github.com/derek-repka/DNACheck/wiki)
 
 [Test Page](https://github.com/derek-repka/DNACheck/wiki/Test-Page)
-* [Meeting 1](https://github.com/derek-repka/DNACheck/wiki/Test-Page#Place-1)
-* [Meeting 2](https://github.com/derek-repka/DNACheck/wiki/Test-Page#Place-2)
+* [Meeting 1](https://github.com/derek-repka/DNACheck/wiki/Test-Page#place-1)
+* [Meeting 2](https://github.com/derek-repka/DNACheck/wiki/Test-Page#place-2)
